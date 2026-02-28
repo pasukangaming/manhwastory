@@ -477,6 +477,7 @@ export default function App() {
               <Lock className="w-8 h-8 text-white" />
             </div>
             <h1 className="text-3xl font-bold text-white">AI Story Studio</h1>
+            <p className="text-blue-400 text-xs font-medium uppercase tracking-widest mt-1">By Arif Teguh Ritsyan</p>
             <p className="text-gray-400 mt-2">Silakan login untuk mengakses tools</p>
           </div>
           
@@ -521,9 +522,17 @@ export default function App() {
           </form>
           
           <div className="p-6 bg-gray-900/50 text-center border-t border-gray-700">
-            <p className="text-xs text-gray-500 italic">
+            <p className="text-xs text-gray-500 italic mb-2">
               Hubungi admin untuk mendapatkan akses member.
             </p>
+            <a 
+              href="https://wa.me/6281234567890" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-xs text-green-500 font-bold hover:underline"
+            >
+              WhatsApp Admin
+            </a>
           </div>
         </div>
       </div>
@@ -538,7 +547,10 @@ export default function App() {
           <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
             <LayoutGrid className="w-5 h-5 text-white" />
           </div>
-          <span className="text-xl font-bold text-white tracking-tight">AI Story Studio</span>
+          <div className="flex flex-col">
+            <span className="text-xl font-bold text-white tracking-tight">AI Story Studio</span>
+            <span className="text-[10px] text-blue-400 font-medium uppercase tracking-wider">By Arif Teguh Ritsyan</span>
+          </div>
         </div>
         
         <div className="flex-grow p-4 space-y-2">
@@ -611,7 +623,10 @@ export default function App() {
           <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
             <LayoutGrid className="w-5 h-5 text-white" />
           </div>
-          <span className="text-lg font-bold text-white tracking-tight">AI Story Studio</span>
+          <div className="flex flex-col">
+            <span className="text-lg font-bold text-white tracking-tight">AI Story Studio</span>
+            <span className="text-[10px] text-blue-400 font-medium uppercase tracking-wider">By Arif Teguh Ritsyan</span>
+          </div>
         </div>
         <button className="p-2 text-gray-400 hover:text-white transition-colors">
           <Settings className="w-5 h-5" />
@@ -627,6 +642,7 @@ export default function App() {
                   <h1 className="text-5xl md:text-6xl font-extrabold text-white tracking-tight">
                     Selamat Datang di <span className="text-blue-500">AI Story Studio</span>
                   </h1>
+                  <p className="text-blue-400 font-bold tracking-[0.2em] uppercase text-sm">By Arif Teguh Ritsyan</p>
                   <p className="text-xl text-gray-400 max-w-2xl mx-auto font-light">
                     Platform kreatif bertenaga AI untuk membantu kreator konten, penulis, dan penggemar komik mewujudkan imajinasi mereka.
                   </p>
@@ -1184,8 +1200,17 @@ export default function App() {
           </button>
         </div>
 
-        <footer className="text-center text-gray-500 text-sm py-8 border-t border-gray-800">
+        <footer className="text-center text-gray-500 text-sm py-8 border-t border-gray-800 flex flex-col items-center space-y-4">
           <p>© 2026 AI Story Studio • Ditenagai oleh Gemini AI</p>
+          <a 
+            href="https://wa.me/6281234567890" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="flex items-center space-x-2 bg-green-600/10 text-green-500 px-4 py-2 rounded-full border border-green-600/20 hover:bg-green-600/20 transition-all"
+          >
+            <Volume2 className="w-4 h-4" />
+            <span className="font-bold">Hubungi Admin (WhatsApp)</span>
+          </a>
         </footer>
       </div>
     </div>
